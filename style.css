@@ -1,0 +1,963 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  /* font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; */
+}
+
+@font-face {
+    font-family:Magnetik-regular;
+    src: url(MagnetTrial-Regular-BF65f3b2c4d8cea.otf);
+}
+
+@font-face {
+    font-family:Magnetik-light;
+    src: url(MagnetTrial-Light-BF65f3b2c535033.otf);
+}
+
+@font-face {
+    font-family:Magnetik-extralight;
+    src: url(MagnetTrial-ExtraLight-BF65f3b2c458ace.otf);
+}
+
+@font-face {
+    font-family:Magnetik-thin;
+    src: url(MagnetTrial-Thin-BF65f3b2c5556af.otf);
+}
+
+@font-face {
+    font-family:Magnetik-medium;
+    src: url(MagnetTrial-Medium-BF65f3b2c54252b.otf);
+}
+
+@font-face {
+    font-family: Magnetik-bold;
+    src: url(MagnetTrial-Bold-BF65f3b2c49dcf9.otf);
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(222, 124, 124);
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    background-image: url(https://yucca.co.za/wp-content/uploads/2025/09/yucca-packaging-homepage-intro-plastic-cups-for-iced-chilled-drinks-2.jpg);
+    background-position: center center;
+    background-size: cover;
+}
+
+nav{
+    height: 12vh;
+    width: 100%;
+    /* position: fixed; */
+    /* background-color: beige; */
+    display: flex;
+    transition: all ease 0.5s;
+    position: relative;
+}
+
+nav::after{
+    content: "";
+    height: 0.5px;
+    width: 100%;
+    position: absolute;
+    /* top:10vh; */
+    bottom: 0;
+    left: 0;
+    background-color: black;
+}
+
+nav:hover{
+    background-color: rgb(236, 230, 230);
+}
+
+
+
+.n{
+    display: flex;
+    /* justify-content: space-evenly; */
+    justify-content: center;
+    align-items: center; 
+    /* background-color: #D5CDC2; */
+    /* font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; */
+    font-family: Magnetik-light;
+    font-size: 10px;
+}
+
+.nav1{
+    height: 100%;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: palevioletred; */
+}
+
+.nav1 h1{
+    font-weight: 100;
+    font-size: 15px;
+}
+.nav1 h1 span{
+    font-weight: 800;
+}
+.nav1 img{
+    height: 35px;
+    width: 35px;
+
+}
+
+.nav2{
+    height: 100%;
+    width: 60%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 20px;
+    /* background-color: peru; */
+}
+
+.nav2 h1{
+    font-weight: 100;
+    font-size: 12px;
+}
+
+.nav3{
+    height: 100%;
+    width: 30%;
+}
+
+.credit{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center; 
+    gap: 10px;
+}
+
+.nav3 button{
+    height: 25px;
+    width: 25px;
+    margin: 5px;
+    font-size: larger;
+    background-color: transparent;
+    border: 1px solid black;
+    border-radius: 2px;
+}
+
+.nav3 h4{
+    color: #707767;
+}
+
+.slogan{
+    height: 50vh;
+    width: 100%;
+    /* background-color:#D5CDC2; */
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    padding: 20px 20px;
+    font-size: 30px;
+}
+
+.slogan h1{
+    position: absolute;
+    left: 60px;
+    font-weight:500;
+    line-height: 1.3;
+    font-family: Magnetik-light;
+
+}
+
+.box{
+    height: 50vh;
+    width: 90%;
+    /* background-color: skyblue; */
+    display: flex;
+    /* position: relative; */
+    justify-content: start;
+    align-items: center;
+    /* justify-content: space-evenly; */
+    gap: 20px;
+    border-radius: 10px;
+    /* background-image: url(https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Y29mZmVlfGVufDB8fDB8fHww); */
+}
+.b{
+    height: 270px;
+    width: 270px;
+    background-color: rgba(236, 236, 222, 0.352);
+    backdrop-filter: blur(30px);
+    position: relative;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    transition: all ease-in 1s;
+
+}
+
+.b h1{
+    font-family: Magnetik-extralight;
+    color: black;
+    position: absolute;
+    font-size: 25px;
+    
+}
+
+.box1{
+    background-color:rgba(234, 226, 216, 0.797);
+}
+
+.o{
+    height: 100%;
+    width: 100%;
+    /* background-color: red; */
+    position: absolute;
+    bottom: -100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-weight: 500;
+}
+
+.o h6{
+    width: 100%;
+    padding: 10px 10px;
+    font-family: Magnetik-extralight;
+    font-size: 15px;
+    font-weight: 250;
+    position: absolute;
+    bottom: 1%;
+}
+
+.o .lines{
+    height: 100%;
+    width: 100%;
+    /* background-color: gray; */
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    top: 0;
+}
+
+.o .line{
+    height: 3vh;
+    width: 100%;
+    /* background-color: hotpink; */
+    position: relative;
+    overflow: hidden;
+}
+
+
+.line p{
+    /* font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; */
+    font-family: Magnetik-light;
+    font-size: 15px;
+    font-weight: 200;
+    /* background-color: blue; */
+    padding: 5px 5px;
+    position: absolute;
+    bottom: -4vh;
+    font-size: 9.5px;
+    transition: 0.5s linear;
+    overflow: hidden;
+
+}
+
+.o:hover .line p{
+    bottom: -1vh;
+}
+
+.b:hover .o{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(252, 252, 239);
+    /* backdrop-filter: blur(10px); */
+    font-size: 10px;
+    line-height: 1.7;
+    border-radius: 10px;
+    top: 0%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 20px;
+    /* transition: all ease-in 0.1ms; */
+}
+
+.box1:hover .overlay1{
+    bottom: 0%;
+}
+
+.o h6::after{
+    content: "";
+    height: 2px;
+    width: 10%;
+    position: absolute;
+    left: 0%;
+    top: 0%;
+    background-color: black;
+    transition: all ease-in 0.3s;
+}
+
+.o:hover h6::after{
+    width: 100%;
+}
+
+.sec2{
+    height: 150vh;
+    width: 100%;
+    background-color: #DFDAC6;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    position: relative;
+}
+
+.container{
+    height: 90vh;
+    width: 120vh;
+    /* background-color: hotpink; */
+    background-image: url(https://yucca.co.za/wp-content/uploads/2025/05/1c9fd89a470793175cfc7f14a7a6e6dc.webp);
+    background-size: cover;
+}
+
+
+
+.tag1, .tag2 {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.tag1 { top: 50vh; }
+.tag2 { top: 65vh; }
+
+.scroll {
+    display: flex;
+    width: max-content;
+}
+
+.scroll span {
+    padding-right: 50px; /* spacing */
+    font-size: 50px;
+    font-family: Magnetik-thin;
+    font-weight: 800;
+}
+
+/* Animations */
+.scroll.right {
+    animation: scrollRight 60s linear infinite;
+}
+
+.scroll.left {
+    animation: scrollLeft 60s linear infinite;
+}
+
+@keyframes scrollRight {
+    from { transform: translateX(-50%); }
+    to { transform: translateX(0); }
+}
+
+@keyframes scrollLeft {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+.cap{
+    height: 33vh;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Magnetik-extralight;
+}
+
+.button{
+    height: 25px;
+    width: 100px;
+    background-color: black;
+    margin-top: 30px;
+    border-radius: 3px;
+    color: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+    font-size: 11px;
+    position: relative;
+    overflow: hidden;
+}
+
+.buttonoverlay{
+    height: 25px;
+    width: 100px;
+    border-radius: 3px;
+    background-color: gray;
+    position: absolute;
+    bottom: -25px;
+    transition: linear 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.button:hover .buttonoverlay{
+    bottom: 0px;
+}
+
+
+.sec3{
+    height: 100vh;
+    width: 100%;
+    background-size:cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.info_container{
+    height: 50vh;
+    width: 130vh;
+    /* background-color: palegoldenrod; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: transparent;
+    z-index: 999999999999;
+}
+
+.i{
+    height: 40vh;
+    width: 40vh;
+    font-family:arial;
+    /* background-color: red; */
+    backdrop-filter: blur(40px);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.i h1{
+    color: white;
+    font-weight: 200;
+    
+}
+
+.o1{
+    height: 100%;
+    width: 100%;
+    background-color: #FFFDF5;
+    position: absolute;
+    bottom: -40vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: Magnetik-thin;
+    font-weight: 800;
+    padding: 15px 15px;
+
+}
+
+.i:hover{
+    height: 50vh;
+    width: 50vh;
+}
+.i:hover .o1{ 
+    top: 0;
+}
+
+.o1 h1{
+    height: 25%;
+    color: black;
+    font-size: 35px;
+    font-weight: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    position: relative;
+}
+
+.o1 .texts{
+
+    height: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    font-size: larger;
+    font-weight: bolder;
+    gap: 1vh;
+
+}
+
+.o1 .text{
+    height: 2vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.o1 .text p{
+    font-size: 12px;
+    font-weight: 800;
+    position: absolute;
+    bottom: -2vh;
+    transition: 0.3s linear;
+}
+
+.o1:hover .text p{
+    bottom: 0vh;
+}
+
+
+
+.o1 h2{
+    height: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    font-weight: bolder;
+}
+
+.o1 h2::before{
+    content: "";
+    position: absolute;
+    height: 2px;
+    width: 10%;
+    background-color: black;
+    top: 80%;
+    left: 0;
+    transition: all ease 0.5s;
+}
+
+.o1:hover h2::before{
+    width: 100%;
+}
+
+.bg-change{
+    position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+    background-image: url(https://yucca.co.za/wp-content/uploads/2025/09/yucca-packaging-for-food-service-takeout-catering-deli-smoothies-coffee-desserts.jpg);
+  transition: background 0.4s ease;
+  z-index: -99;
+  background-size:cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.info2:hover ~ .bg-change{
+        background-image: url(https://yucca.co.za/wp-content/uploads/2025/09/yucca-packaging-meat-poultry-seafood-mince-steak-chicken-and-more.jpg);
+}
+
+.info3:hover ~ .bg-change{
+        background-image:url(https://yucca.co.za/wp-content/uploads/2025/11/yucca-packaging-agriculture-strawberry-blueberry-gooseberry-grapes-kiwi-avo.jpg);
+}
+
+.sec4{
+    height: 100vh;
+    width: 100%;
+    background-color: #FFFDF5;
+    padding: 80px 80px;
+    color: black;
+    font-family: Magnetik-extralight;
+}
+
+.commit{
+    height: calc(100%/3);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.mission{
+    height: calc(100%/3);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+.vision{
+    height: calc(100%/3);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.commith1{
+    height: 100%;
+    width: 60%;
+    font-size: 46px;
+    font-weight: 800;
+    
+}
+
+.commitdes{
+    height: 100%;
+    width: 40%;
+    font-size: 15px;
+    display: flex;
+    flex-direction: column;
+    font-family: Magnetik-light;
+}
+
+.commitdes button{
+    height: 25px;
+    width: 80px;
+    font-family: magnetik-light;
+    margin-top: 20px;
+    background-color: black;
+    color: whitesmoke;
+    border: none;
+    border-radius: 3px;
+    font-weight: 1000;
+}
+
+.commit::after{
+    content: "";
+    position: absolute;
+    height: 0.5px;
+    width: 100%;
+    background-color: black;
+    bottom: 0;
+    left: 0;
+}
+
+.missionhead{
+    height: 100%;
+    width: 60%;
+    font-size: 15px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.missionhead button{
+    height: 10px;
+    width: 10px;
+    background-color: black;
+    border-radius: 3px;
+    border: none;
+}
+
+.missiondes{
+    height: 100%;
+    width: 40%;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    font-family: Magnetik-light;
+}
+
+.mission::after{
+    content: "";
+    position: absolute;
+    height: 0.5px;
+    width: 100%;
+    background-color: black;
+    bottom: 0;
+    left: 0;
+}
+
+.visionhead{
+    height: 100%;
+    width: 60%;
+    font-size: 15px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.visiondef{
+    height: 100%;
+    width: 40%;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    font-family: Magnetik-light;
+}
+
+.visionhead button{
+    height: 10px;
+    width: 10px;
+    background-color: black;
+    border-radius: 3px;
+    border: none;
+}
+
+.sec5{
+    height: 70vh;
+    width: 100%;
+    background-color: #FFFDF5;
+    padding: 40px 70px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.title h1{
+    font-family: Magnetik-extralight;
+    color: black;
+    font-size: 30px;
+}
+
+.tray{
+    margin-top: 30px;
+    height: 46vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.u{
+    height: 100%;
+    width:270px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+}
+
+.u .imgbox{
+    height: 270px;
+    width: 100%;
+    background-color: #F8F4EB;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imgbox img{
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.imgbox:hover img{
+    transform: scale(1.1);
+}
+
+.u .productname{
+    height: 10%;
+    width: 100%;
+    font-family:sans-serif;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+
+}
+
+.u .price{
+    height: 10%;
+    width: 100%;
+    font-family:sans-serif;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.price span{
+    font-weight: bold;
+}
+
+.sec6{
+    height: 75vh;
+    width: 100%;
+    background-color: #12271D;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    font-family: Magnetik-thin;
+    font-weight: 800;
+    color: #FFFDF5;
+    overflow: hidden;
+}
+
+.ut1{
+    height: 40vh;
+    width: 100%;
+    display: flex;
+    position: relative;
+    
+}
+
+.ut1 .left{
+    height: 100%;
+    width: 70%;
+    padding: 50px 50px;
+}
+
+.ut1 .left h1{
+    margin-top: 10px;
+    font-size: 41px;
+    font-family: Magnetik-extralight;
+}
+
+.ut1 .right{
+    height: 100%;
+    width: 30%;
+}
+
+.ut1 .right img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transform: scale(1.4);
+}
+
+.ut1::after{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    content: "";
+    height: 1px;
+    width: 100%;
+    background-color: white;
+}
+.ut2{
+    height: 20vh;
+    width: 100%;
+    position: relative;
+    font-family: Magnetik-extralight;
+    font-weight: 800;
+    display: flex;
+    width: max-content;
+    align-items: center;
+}
+
+
+.ut2::after{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    content: "";
+    height: 2px;
+    width: 100%;
+    background-color: white;
+}
+
+.ut2 h1 {
+    font-size: 40px;
+    font-family: Magnetik-extralight;
+    font-weight: 800;
+}
+
+.scrolll h1{
+    animation: scrollLeft 15s linear infinite;
+}
+
+@keyframes scrollLeft {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+.sec7{
+    height: 110vh;
+    width: 100%;
+    background-color: #FFFDF5;
+}
+
+.p1{
+    height: 25%;
+    width: 100%;
+    display: flex;
+}
+
+.p1 .l{
+    height: 100%;
+    width: 50%;
+    font-family: Magnetik-extralight;
+    font-weight: 800;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.p1 .r{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.p2{
+    height: 75%;
+    width: 100%;
+    display: flex;
+}
+
+.p2 .first{
+    height: 100%;
+    width: 50%;
+    padding-left: 80px;
+    padding-right: 80px;
+}
+
+.p2 .second{
+    height: 100%;
+    width: 50%;
+}
+
+.bb{
+    height: calc(100%/8);
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.bb::after{
+    position: absolute;
+    content: "";
+    left: 0;
+    bottom: 0;
+    height: 0.5px;
+    width: 100%;
+    background-color: black;
+}
+
+.bullet{
+    height: 10px;
+    width: 10px;
+    background-color: black;
+    border-radius: 3px;
+}
+
+.fact{
+    font-family: Magnetik-light;
+    font-size: 30px;
+}
